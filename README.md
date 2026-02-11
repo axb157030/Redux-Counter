@@ -9,3 +9,9 @@
 npm install
 npm run dev
 ```
+
+## Live Demo
+
+You can view the deployed app here:
+
+https://axb157030.github.io/Redux-Counter
