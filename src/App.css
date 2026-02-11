@@ -1,0 +1,21 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.card {
+  padding: 2em;
+}
+
+.counter-item-wrapper {
+  margin-bottom: 20px;
+}
+.btn-group .btn {
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+.counter-list {
+  margin-top: 20px;
+}
